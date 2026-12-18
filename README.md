@@ -1,3 +1,5 @@
+> **This guide has moved** to https://hilaryhavens.github.io/claude-dh-guides/setup-web/ (source: [hilaryhavens/claude-dh-guides](https://github.com/hilaryhavens/claude-dh-guides), folder `setup-web/`). This repository is kept so old links and Canvas images keep working.
+
 # Claude Code on the Web: GitHub Setup Guide
 
 Student guide to connecting GitHub to Claude Code on the web, installing the Claude GitHub App, and running a first cloud task.
